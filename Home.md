@@ -6,3 +6,6 @@
 
 ## 1.21
 
+# 规则列表
+https://github.com/aji110905/Carpet-Aji-Addition/wiki/%E8%A7%84%E5%88%99
+
